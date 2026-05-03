@@ -1,4 +1,4 @@
-# Nifty 50 — Financial Time Series Forecasting
+8# Nifty 50 — Financial Time Series Forecasting
 
 Univariate time series modelling on 5 Nifty 50 equities using ARIMA and Holt-Winters Exponential Smoothing. The objective is not just point forecasting — it is characterising the distributional properties of each series, validating stationarity assumptions, diagnosing model residuals, and quantifying forecast uncertainty through confidence intervals.
 
@@ -131,4 +131,3 @@ Or run directly in Colab — the notebook installs dependencies in the first cel
 
 **Ganesh Kamble**  
 B.Sc. Statistics — Kishinchand Chellaram College, Mumbai  
-[LinkedIn](https://linkedin.com/in/ganeshkamble) · [GitHub](https://github.com/ganeshkamble)
